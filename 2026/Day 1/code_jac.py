@@ -16,5 +16,3 @@ pt2 = prod([i[0] for i in sorted(counts.items(), key=lambda x: x[1])[:3]])
 print(pt1)
 print(pt2)
 
-
-
