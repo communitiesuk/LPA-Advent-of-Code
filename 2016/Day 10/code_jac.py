@@ -1,6 +1,3 @@
-from quopri import decode
-
-
 with open('input_jac.txt') as f:
     data = [d.strip() for d in f.readlines()]
     
